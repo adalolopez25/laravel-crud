@@ -1,14 +1,4 @@
-<<<<<<< HEAD
-@props(['type' => 'text', 'placeholder' => ''])
 
-<input
-    type="{{ $type }}"
-    placeholder="{{ $placeholder }}"
-    {{ $attributes->merge([
-        'class' => 'w-full border-2 border-gray-300 p-2 rounded focus:border-blue-500 outline-none transition'
-    ]) }}
->
-=======
 @props([
     'label' => '',
     'name' => '',
@@ -35,4 +25,3 @@
                focus:border-blue-500 focus:ring-1 focus:ring-blue-500/50 shadow-sm"
     >
 </div>
->>>>>>> bc49528e9d5915282c7da24b1313f9c67990e63f

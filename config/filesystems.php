@@ -41,11 +41,8 @@ return [
         'public' => [
             'driver' => 'local',
             'root' => storage_path('app/public'),
-<<<<<<< HEAD
             'url' => rtrim(env('APP_URL', 'http://localhost'), '/').'/storage',
-=======
             'url' => rtrim(env('APP_URL'), '/').'/storage',
->>>>>>> bc49528e9d5915282c7da24b1313f9c67990e63f
             'visibility' => 'public',
             'throw' => false,
             'report' => false,

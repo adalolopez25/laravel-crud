@@ -7,10 +7,7 @@ use Illuminate\Foundation\Configuration\Middleware;
 return Application::configure(basePath: dirname(__DIR__))
     ->withRouting(
         web: __DIR__.'/../routes/web.php',
-<<<<<<< HEAD
-=======
         api: __DIR__.'/../routes/api.php',
->>>>>>> bc49528e9d5915282c7da24b1313f9c67990e63f
         commands: __DIR__.'/../routes/console.php',
         health: '/up',
     )
